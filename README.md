@@ -16,11 +16,3 @@ Learning about network security and using tools to scan and analyze networks.
 Task 3: Web Application Security
 
 Understanding common vulnerabilities in web applications and how to identify them.
-
-Task 4: Exploitation & System Security
-
-Learning about system vulnerabilities and basic exploitation techniques to understand how attacks happen.
-
-Task 5: Capstone Project & Incident Response
-
-A final project that applies the learned skills and focuses on handling security incidents and responses.
